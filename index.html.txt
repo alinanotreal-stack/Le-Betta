@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Betta - Local Video</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            padding: 10px 0;
+        }
+        h1 { color: #ffcc00; font-size: 1.5rem; margin: 10px 0; text-transform: uppercase; }
+
+        /* Ad Slot */
+        .ad-slot {
+            width: 320px;
+            height: 50px;
+            margin: 10px 0;
+            background: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Video Box - Optimized Ratio */
+        .video-box {
+            position: relative;
+            width: 260px;
+            height: 460px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.4);
+            background: #000;
+        }
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Blocking Pause */
+        .overlay-mask {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 5;
+            background: transparent;
+        }
+
+        #start-btn {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.85);
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            cursor: pointer;
+        }
+
+        .share-btn {
+            margin: 20px 0;
+            background-color: #25D366;
+            color: white;
+            padding: 12px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ad-slot">
+        <script type="text/javascript">
+            atOptions = { 'key' : '25bbb9700f57579f19cd3e502e2e3e66', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };
+        </script>
+        <script type="text/javascript" src="https://renewsymbolmosque.com/25bbb9700f57579f19cd3e502e2e3e66/invoke.js"></script>
+    </div>
+
+    <h1>LE BETTA</h1>
+
+    <div class="video-box">
+        <div class="overlay-mask"></div>
+        <div id="start-btn" onclick="playNow()">
+            <p style="font-size: 40px; color: #ffcc00;">▶</p>
+            <p>CLICK TO PLAY</p>
+        </div>
+        
+        <video id="myVid" loop playsinline>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="ad-slot">
+        <script type="text/javascript">
+            atOptions = { 'key' : '25bbb9700f57579f19cd3e502e2e3e66', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };
+        </script>
+        <script type="text/javascript" src="https://renewsymbolmosque.com/25bbb9700f57579f19cd3e502e2e3e66/invoke.js"></script>
+    </div>
+
+    <a href="https://api.whatsapp.com/send?text=Watch Girish Magic! 🔥 https://tumar-site.com" class="share-btn">
+        Share on WhatsApp
+    </a>
+
+    <script>
+        function playNow() {
+            var v = document.getElementById('myVid');
+            document.getElementById('start-btn').style.display = 'none';
+            v.play();
+        }
+    </script>
+</body>
+</html>
